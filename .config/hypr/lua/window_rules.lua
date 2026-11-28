@@ -13,6 +13,7 @@ hl.window_rule({ match = { title = "^(KooL Quick Cheat Sheet)$" }, tag = "+KooL_
 hl.window_rule({ match = { title = "^(KooL Hyprland Settings)$" }, tag = "+KooL_Settings" })
 hl.window_rule({ match = { class = "^(nwg-displays|nwg-look)$" }, tag = "+KooL-Settings" })
 hl.window_rule({ match = { class = "^(Alacritty|kitty|kitty-dropterm)$" }, tag = "+terminal" })
+hl.window_rule({ match = { class = "^(com.mitchellh.ghostty)$" }, opacity = "0.95 0.9", no_blur = true })
 hl.window_rule({ match = { class = "^([Tt]hunderbird|org.mozilla.Thunderbird)$" }, tag = "+email" })
 hl.window_rule({ match = { class = "^(eu.betterbird.Betterbird)$" }, tag = "+email" })
 hl.window_rule({ match = { class = "^(org.gnome.Evolution)$" }, tag = "+email" })
