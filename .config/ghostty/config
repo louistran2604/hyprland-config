@@ -2,6 +2,7 @@
 font-family = Roboto Mono for Powerline
 font-size = 14
 font-codepoint-map = U+2718=DejaVu Sans Mono
+font-codepoint-map = U+21E1=DejaVu Sans Mono
 
 # === Window ===
 window-decoration = none
